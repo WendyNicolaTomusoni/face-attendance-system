@@ -44,38 +44,27 @@ The system uses computer vision and face recognition technology to match faces s
 ---
 
 # 📂 Project Structure
+
+```text
 face-attendance-system
 │
 ├── src
-│ │
-│ ├── register_faces.py
-│ ├── encode_faces.py
-│ └── attendance_system.py
-│
-├── dataset
-│ │
-│ └── student_images
-│ └── Wendy
-│ ├── 0.jpg
-│ ├── 1.jpg
-│ └── ...
-│
-├── encodings
-│ │
-│ └── face_encodings.pkl
-│
-├── attendance
-│ │
-│ └── attendance.csv
+│   │
+│   ├── register_faces.py
+│   ├── encode_faces.py
+│   └── attendance_system.py
 │
 ├── screenshots
-│ │
-│ ├── face-recognition.png
-│ └── attendance-record.png
+│   │
+│   ├── face-recognition.png
+│   └── attendance-record.png
 │
 ├── requirements.txt
 │
-└── README.md
+├── README.md
+│
+└── .gitignore
+```
 
 
 ---
